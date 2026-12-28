@@ -1,10 +1,20 @@
-# Neighbours
+# Neighbours Enhancer
 
 The skateboard race from Impulze, 1991, as a program of its own for the ZX Spectrum Next. It is the same game, with the same rules, speed and controls. The pictures have 256 colours, the streets scroll by pixels, everything that moves is a hardware sprite, and each video frame shows a new picture.
 
 Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 <img src="docs/screenshots/menu.png" width="256" height="192" alt="The menu, over the street"> <img src="docs/screenshots/street.png" width="256" height="192" alt="The player in the street between two rivals"> <img src="docs/screenshots/field.png" width="256" height="192" alt="Rivals and people at the edge of a field">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Neighbours Enhancer](https://spun.nextbestnetwork.com/catalogue/gs88x0). On a Next with SPUN:
+
+```
+.spun get gs88x0
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/gs88x0/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/neighbours](https://www.stalepixels.com/dev/spooge/neighbours/).
 
 You need the original game as `Neighbours.dsk`. The program reads its tracks, texts, pictures and tunes from that file, and has none of them itself. You must own the original or be allowed to use it.
 
