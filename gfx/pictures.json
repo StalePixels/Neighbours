@@ -1,0 +1,806 @@
+{
+ "regions": [
+  {
+   "name": "game",
+   "page": 48,
+   "first": "0x6978",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 7552,
+     "length": 2432
+    },
+    {
+     "file": 1,
+     "offset": 10240,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 15104,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 19968,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 24832,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 29696,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 34560,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 39424,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 44288,
+     "length": 3592
+    }
+   ]
+  },
+  {
+   "name": "maps",
+   "page": 53,
+   "first": "0x4000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 48512,
+     "length": 384
+    },
+    {
+     "file": 1,
+     "offset": 49152,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 54016,
+     "length": 1920
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "game",
+   "region": "game",
+   "page": 54,
+   "pages": 9,
+   "pictures": [
+    "scenery",
+    "player",
+    "rival",
+    "people",
+    "face"
+   ]
+  },
+  {
+   "name": "maps",
+   "region": "maps",
+   "page": 63,
+   "pages": 0,
+   "pictures": []
+  }
+ ],
+ "sets": [
+  {
+   "name": "tiles",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "things",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "panel",
+   "first": 0,
+   "count": 256
+  }
+ ],
+ "pictures": [
+  {
+   "id": "rival/bmx0_up",
+   "region": "game",
+   "address": "0x718D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/bmx0_up_right",
+   "region": "game",
+   "address": "0x721D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/bmx0_right",
+   "region": "game",
+   "address": "0x72AD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/bmx0_down_right",
+   "region": "game",
+   "address": "0x733D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/bmx0_down",
+   "region": "game",
+   "address": "0x73CD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/bmx0_down_left",
+   "region": "game",
+   "address": "0x745D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/bmx0_left",
+   "region": "game",
+   "address": "0x74ED",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/bmx0_up_left",
+   "region": "game",
+   "address": "0x757D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/cart0_up",
+   "region": "game",
+   "address": "0x760D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/cart0_up_right",
+   "region": "game",
+   "address": "0x769D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/cart0_right",
+   "region": "game",
+   "address": "0x772D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/cart0_down_right",
+   "region": "game",
+   "address": "0x77BD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/cart0_down",
+   "region": "game",
+   "address": "0x784D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/cart0_down_left",
+   "region": "game",
+   "address": "0x78DD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/cart0_left",
+   "region": "game",
+   "address": "0x796D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/cart0_up_left",
+   "region": "game",
+   "address": "0x79FD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/trike0_up",
+   "region": "game",
+   "address": "0x7A8D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/trike0_up_right",
+   "region": "game",
+   "address": "0x7B1D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/trike0_right",
+   "region": "game",
+   "address": "0x7BAD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/trike0_down_right",
+   "region": "game",
+   "address": "0x7C3D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/trike0_down",
+   "region": "game",
+   "address": "0x7CCD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/trike0_down_left",
+   "region": "game",
+   "address": "0x7D5D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/trike0_left",
+   "region": "game",
+   "address": "0x7DED",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "rival/trike0_up_left",
+   "region": "game",
+   "address": "0x7E7D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/fall0",
+   "region": "game",
+   "address": "0x7F0D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/fall1",
+   "region": "game",
+   "address": "0x7F55",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/fall2",
+   "region": "game",
+   "address": "0x7F9D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/up0",
+   "region": "game",
+   "address": "0x9980",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/up_right0",
+   "region": "game",
+   "address": "0x9BC0",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/right0",
+   "region": "game",
+   "address": "0x9E00",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/down_right0",
+   "region": "game",
+   "address": "0xA040",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/down0",
+   "region": "game",
+   "address": "0xA280",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/down_left0",
+   "region": "game",
+   "address": "0xA4C0",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/left0",
+   "region": "game",
+   "address": "0xA700",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "player/up_left0",
+   "region": "game",
+   "address": "0xA940",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "face/face0",
+   "region": "game",
+   "address": "0x7FE5",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 32,
+   "sets": [
+    "panel"
+   ]
+  },
+  {
+   "id": "face/face1",
+   "region": "game",
+   "address": "0x8085",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 32,
+   "sets": [
+    "panel"
+   ]
+  },
+  {
+   "id": "face/face2",
+   "region": "game",
+   "address": "0x8125",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 32,
+   "sets": [
+    "panel"
+   ]
+  },
+  {
+   "id": "face/face3",
+   "region": "game",
+   "address": "0x81C5",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 32,
+   "sets": [
+    "panel"
+   ]
+  },
+  {
+   "id": "face/player",
+   "region": "game",
+   "address": "0x8265",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 32,
+   "sets": [
+    "panel"
+   ]
+  },
+  {
+   "id": "face/nobody",
+   "region": "game",
+   "address": "0xC260",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 32,
+   "sets": [
+    "panel"
+   ]
+  },
+  {
+   "id": "people/boy0_0",
+   "region": "game",
+   "address": "0x9080",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/boy1_0",
+   "region": "game",
+   "address": "0x90E0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/lady0_0",
+   "region": "game",
+   "address": "0x9140",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/lady1_0",
+   "region": "game",
+   "address": "0x91A0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/man0_0",
+   "region": "game",
+   "address": "0x9200",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/man1_0",
+   "region": "game",
+   "address": "0x9260",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/roo0_0",
+   "region": "game",
+   "address": "0x92C0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/roo1_0",
+   "region": "game",
+   "address": "0x9320",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/dog0_0",
+   "region": "game",
+   "address": "0x9380",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/dog1_0",
+   "region": "game",
+   "address": "0x93E0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/lunch_0",
+   "region": "game",
+   "address": "0x9620",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/film_0",
+   "region": "game",
+   "address": "0x9680",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/sweet_0",
+   "region": "game",
+   "address": "0x96E0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/bone_0",
+   "region": "game",
+   "address": "0x9740",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "people/points_0",
+   "region": "game",
+   "address": "0x97A0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "scenery/a",
+   "region": "game",
+   "address": "0xB300",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 512,
+   "sets": [
+    "tiles"
+   ]
+  },
+  {
+   "id": "scenery/b",
+   "region": "game",
+   "address": "0xB700",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 512,
+   "sets": [
+    "tiles"
+   ]
+  },
+  {
+   "id": "scenery/c",
+   "region": "game",
+   "address": "0xBB00",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 448,
+   "sets": [
+    "tiles"
+   ]
+  }
+ ],
+ "data": [
+  {
+   "id": "track0",
+   "region": "maps",
+   "address": "0x4000",
+   "length": 5760
+  },
+  {
+   "id": "logo",
+   "region": "game",
+   "address": "0x8D14",
+   "length": 876
+  },
+  {
+   "id": "font",
+   "region": "game",
+   "address": "0xBE98",
+   "length": 968
+  },
+  {
+   "id": "voice1",
+   "region": "game",
+   "address": "0x870E",
+   "length": 386
+  },
+  {
+   "id": "voice2",
+   "region": "game",
+   "address": "0x8890",
+   "length": 386
+  },
+  {
+   "id": "periods",
+   "region": "game",
+   "address": "0x86D9",
+   "length": 53
+  }
+ ]
+}

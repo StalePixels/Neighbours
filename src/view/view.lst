@@ -1,0 +1,8 @@
+asset_panel0_zx7.asm
+asset_panel1_zx7.asm
+asset_panel2_zx7.asm
+asset_logo_zx7.asm
+view.c
+text.c
+panel.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
